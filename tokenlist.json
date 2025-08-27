@@ -1,0 +1,17 @@
+{
+  "name": "ROSA TokenList",
+  "timestamp": "2025-08-27T00:00:00+00:00",
+  "version": { "major": 1, "minor": 0, "patch": 0 },
+  "logoURI": "https://raw.githubusercontent.com/FeiFeiO123/rosa-tokenlist/refs/heads/main/LoRes.png",
+  "keywords": ["rosa", "demo", "erc20"],
+  "tokens": [
+    {
+      "chainId": 56,
+      "address": "0xYourTokenAddressHere",
+      "name": "ROSA Token",
+      "symbol": "ROSA",
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/FeiFeiO123/rosa-tokenlist/refs/heads/main/LoRes.png"
+    }
+  ]
+}
